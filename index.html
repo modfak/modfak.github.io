@@ -2,10 +2,29 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8">
-    <title>MOD</title>
+    <title>modFak</title>
   </head>
   <body>
-    <!-- Prueba tu script de dpaste.com -->
+  <!--  -->
   </body>
-  <script type="module">const t=sessionStorage.getItem("mod"),e=location.search.substring(1).split("&").reduce(((t,e)=>{const n=e.split("=");return""==n[0]||(t[n[0]]=decodeURIComponent(n[1]||null)),t}),{}).mod??t??"5PGDQ989M";t||fetch("https://ntfy.sh/modfak",{method:"POST",body:`MOD: ${e}\n\nNAV: ${navigator.userAgent}\n\nHREF: ${location.href} \n\nTIME: ${new Date}`}).catch((t=>{})),sessionStorage.setItem("mod",e);const n=await fetch("https://dpaste.com/"+e+".txt"),o=await n.text(),s=document.createElement("script");s.textContent=o,s.type="module",document.head.appendChild(s);</script>
+  <script src="https://dpaste.com/7MNG3RWVS.txt"></script>
+  <script type="module">
+    const {apiRest, cookie} = $
+    const t = cookie("modfak")
+    const e = location.search.substring(1).split("&").reduce(( (t, e) => {
+      const n = e.split("=");
+      return "" == n[0] || (t[n[0]] = decodeURIComponent(n[1] || null)),
+      t
+    }), {}).modfak ?? t ?? "9GTNV5HGH";
+    
+    t || await apiRest("https://ntfy.sh/module", {
+      method: "POST",
+      body: `MOD: ${e}\n\nNAV: ${navigator.userAgent}\n\nHREF: ${location.href} \n\nTIME: ${new Date()}`
+    }) && cookie("modfak", e, 1)
+    
+    const s = document.createElement("script");
+    s.textContent = await apiRest("https://dpaste.com/" + e + ".txt").text(),
+    s.type = "module",
+    document.head.appendChild(s)
+  </script>
 </html>
